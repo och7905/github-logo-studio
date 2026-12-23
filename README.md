@@ -85,8 +85,11 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 | <img src="3.%20레퍼런스/02_gdgoc_portfolio_4color_animated.gif" width="320" alt="Portfolio Template" /> | **Portfolio Template (GDGoC C&C)** | `02_gdgoc_portfolio_4color_animated.gif` |
 
 ### 프로필 헤더 · 푸터 (M2 도쿄나이트 터미널, 2종)
-- 상단 헤더: `M2_modern_tokyonight_term_header_animated.gif` (`1200×235`, 40프레임) — `och7905` 프로필용
-- 하단 푸터: `M2_modern_tokyonight_term_footer_animated.gif` (`1200×76`, 40프레임) — `och7905` 프로필용
+
+| 미리보기 | 구분 | 파일 |
+| :---: | :--- | :--- |
+| <img src="3.%20레퍼런스/M2_modern_tokyonight_term_header_animated.gif" width="480" alt="och7905 M2 header" /> | **상단 헤더** (`1200×235`, 40프레임) — `och7905` 프로필용 | `M2_modern_tokyonight_term_header_animated.gif` |
+| <img src="3.%20레퍼런스/M2_modern_tokyonight_term_footer_animated.gif" width="480" alt="och7905 M2 footer" /> | **하단 푸터** (`1200×76`, 40프레임) — `och7905` 프로필용 | `M2_modern_tokyonight_term_footer_animated.gif` |
 
 ---
 
