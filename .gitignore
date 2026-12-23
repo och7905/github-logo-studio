@@ -1,0 +1,11 @@
+# Temporary animation frames & verification dumps
+1. 작업물/tmp_*/
+1. 작업물/verify*/
+1. 작업물/skill_test/
+*.rgba
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
