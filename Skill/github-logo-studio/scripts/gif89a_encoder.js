@@ -263,13 +263,32 @@ function encodeGifFromFrames(framesRgba, w, h, delayCs, opts = {}) {
     0x03, 0x01, 0x00, 0x00, 0x00,
   ]));
 
+  // Auto-detect whether any opaque pixel becomes transparent between consecutive frames.
+  // If so, disposal=2 (restore to transparent background) is REQUIRED to prevent ghost trails
+  // in Chrome/GitHub/Photos (e.g., bobbing pixel icons, hopping badges, shrinking sparkles).
+  let needsClear = false;
+  if (opts.disposal === 2) {
+    needsClear = true;
+  } else if (opts.disposal !== 1) {
+    outer: for (let f = 1; f < quantized.length; f++) {
+      const prev = quantized[f - 1];
+      const cur = quantized[f];
+      for (let i = 0; i < prev.length; i++) {
+        if (prev[i] !== 0 && cur[i] === 0) {
+          needsClear = true;
+          break outer;
+        }
+      }
+    }
+  }
+
   const minCodeSize = 8;
   for (let f = 0; f < quantized.length; f++) {
     const cur = quantized[f];
     let left = 0, top = 0, fw = w, fh = h;
     let payload;
 
-    if (f === 0) {
+    if (needsClear || f === 0) {
       payload = cur;
     } else {
       const prev = quantized[f - 1];
@@ -306,7 +325,9 @@ function encodeGifFromFrames(framesRgba, w, h, delayCs, opts = {}) {
 
     const gce = Buffer.alloc(8);
     gce[0] = 0x21; gce[1] = 0xf9; gce[2] = 0x04;
-    gce[3] = 0x05; // disposal=1 | transparent flag=1
+    // disposal=2 (0x09) restores to background color (transparent) before next frame;
+    // disposal=1 (0x05) leaves frame in place (safe only when no opaque pixel turns transparent).
+    gce[3] = needsClear ? 0x09 : 0x05;
     gce.writeUInt16LE(delayCs, 4);
     gce[6] = 0x00;
     gce[7] = 0x00;

@@ -83,6 +83,7 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 | <img src="3.%20레퍼런스/02_agvoht_heatmap_bevel_animated.gif" width="320" alt="AGV/OHT 열화 예지보전 AI" /> | **AGV/OHT 열화 예지보전 AI** | `02_agvoht_heatmap_bevel_animated.gif` |
 | <img src="3.%20레퍼런스/04_browser_portfolio_cv_animated.gif" width="320" alt="Academic Portfolio" /> | **Academic Portfolio** | `04_browser_portfolio_cv_animated.gif` |
 | <img src="3.%20레퍼런스/02_gdgoc_portfolio_4color_animated.gif" width="320" alt="Portfolio Template" /> | **Portfolio Template (GDGoC C&C)** | `02_gdgoc_portfolio_4color_animated.gif` |
+| <img src="3.%20레퍼런스/01_logostudio_arcade_gif_badge_animated.gif" width="320" alt="LogoStudio" /> | **LogoStudio** | `01_logostudio_arcade_gif_badge_animated.gif` |
 
 ### 프로필 헤더 · 푸터 (M2 도쿄나이트 터미널, 2종)
 
