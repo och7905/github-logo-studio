@@ -2,6 +2,8 @@
 
 GitHub README용 **레트로 픽셀 로고**, **모던 벡터 헤더·푸터**, **투명 배경 애니메이션 GIF**를 일관된 품질로 제작하기 위한 AI 에이전트 Skill 및 레퍼런스 아카이브입니다.
 
+<img width="480" alt="LogoStudio" src="3.%20레퍼런스/01_logostudio_arcade_gif_badge_animated.gif" />
+
 다른 PC에 이 저장소를 클론한 뒤, 에이전트에게 `Skill` 폴더를 참고하도록 요청하면 동일한 스타일과 검증 절차로 새 프로젝트 로고를 바로 생성할 수 있습니다.
 
 ---
