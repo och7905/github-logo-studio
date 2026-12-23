@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="assets/studio_header_animated.gif" width="100%" alt="github-logo-studio" />
-</div>
-
 # github-logo-studio
 
 GitHub README용 **레트로 픽셀 로고**, **모던 벡터 헤더·푸터**, **투명 배경 애니메이션 GIF89a**를 일관된 품질로 제작하기 위한 AI 에이전트 Skill 및 레퍼런스 아카이브입니다.
@@ -115,7 +111,3 @@ powershell -ExecutionPolicy Bypass `
   -ExtractDir "1. 작업물\verify" `
   -SampleFrames "0,10,20,30"
 ```
-
-<div align="center">
-  <img src="assets/studio_footer_animated.gif" width="100%" alt="github-logo-studio footer" />
-</div>
