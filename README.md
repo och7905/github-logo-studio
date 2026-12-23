@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="3.%20레퍼런스/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="GitHub Logo Studio" />
+  <img src="assets/studio_header_animated.gif" width="100%" alt="github-logo-studio" />
 </div>
 
 # github-logo-studio
@@ -14,6 +14,7 @@ GitHub README용 **레트로 픽셀 로고**, **모던 벡터 헤더·푸터**, 
 
 ```text
 .
+├── assets/                                   # 이 저장소 README 전용 헤더·푸터 GIF (2종)
 ├── Skill/
 │   └── github-logo-studio/
 │       ├── SKILL.md                          # 제작 런북 및 핵심 규칙
@@ -86,8 +87,8 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 | <img src="3.%20레퍼런스/02_gdgoc_portfolio_4color_animated.gif" width="320" alt="Portfolio Template" /> | **Portfolio Template (GDGoC C&C)** | `02_gdgoc_portfolio_4color_animated.gif` |
 
 ### 프로필 헤더 · 푸터 (M2 도쿄나이트 터미널, 2종)
-- 상단 헤더: `M2_modern_tokyonight_term_header_animated.gif` (`1200×235`, 40프레임) — 이 README 최상단 배너
-- 하단 푸터: `M2_modern_tokyonight_term_footer_animated.gif` (`1200×76`, 40프레임) — 이 README 최하단 배너
+- 상단 헤더: `M2_modern_tokyonight_term_header_animated.gif` (`1200×235`, 40프레임) — `och7905` 프로필용
+- 하단 푸터: `M2_modern_tokyonight_term_footer_animated.gif` (`1200×76`, 40프레임) — `och7905` 프로필용
 
 ---
 
@@ -105,5 +106,5 @@ powershell -ExecutionPolicy Bypass -File "Skill\github-logo-studio\scripts\verif
 ```
 
 <div align="center">
-  <img src="3.%20레퍼런스/M2_modern_tokyonight_term_footer_animated.gif" width="100%" alt="och7905 footer" />
+  <img src="assets/studio_footer_animated.gif" width="100%" alt="github-logo-studio footer" />
 </div>
