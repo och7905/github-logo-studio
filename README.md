@@ -96,13 +96,24 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 
 ```powershell
 # 픽셀 SVG -> 투명 PNG 일괄 변환
-powershell -ExecutionPolicy Bypass -File "Skill\github-logo-studio\scripts\rasterize_pixel_pngs.ps1" -InputPath "2. 결과물" -OutputDir "2. 결과물" -Pattern "^P[1-3]_.*\.svg$"
+powershell -ExecutionPolicy Bypass `
+  -File "Skill\github-logo-studio\scripts\rasterize_pixel_pngs.ps1" `
+  -InputPath "2. 결과물" `
+  -OutputDir "2. 결과물" `
+  -Pattern "^P[1-3]_.*\.svg$"
 
 # 원시 RGBA/BGRA 프레임 -> 투명 GIF89a 인코딩
-node "Skill\github-logo-studio\scripts\gif89a_encoder.js" --dir "1. 작업물\tmp_frames" --prefix "hdr" --width 1200 --height 235 --frames 40 --delay 10 --bgra --dither --out "3. 레퍼런스\output_animated.gif"
+node "Skill\github-logo-studio\scripts\gif89a_encoder.js" `
+  --dir "1. 작업물\tmp_frames" --prefix "hdr" `
+  --width 1200 --height 235 --frames 40 --delay 10 `
+  --bgra --dither --out "3. 레퍼런스\output_animated.gif"
 
 # 완성 GIF 전 프레임 디코딩 및 투명도 검증
-powershell -ExecutionPolicy Bypass -File "Skill\github-logo-studio\scripts\verify_gif.ps1" -GifPath "3. 레퍼런스\output_animated.gif" -ExtractDir "1. 작업물\verify" -SampleFrames "0,10,20,30"
+powershell -ExecutionPolicy Bypass `
+  -File "Skill\github-logo-studio\scripts\verify_gif.ps1" `
+  -GifPath "3. 레퍼런스\output_animated.gif" `
+  -ExtractDir "1. 작업물\verify" `
+  -SampleFrames "0,10,20,30"
 ```
 
 <div align="center">
