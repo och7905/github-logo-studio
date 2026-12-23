@@ -69,9 +69,9 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 
 ---
 
-## 레퍼런스 아카이브 (`3. 레퍼런스/`, 총 13종)
+## 레퍼런스 아카이브 (`3. 레퍼런스/`, 총 14종)
 
-### 프로젝트 픽셀 로고 (11종)
+### 프로젝트 픽셀 로고 (12종)
 
 | 미리보기 | 프로젝트 | 파일 |
 | :---: | :--- | :--- |
@@ -86,6 +86,7 @@ Skill 폴더를 참고해서 https://github.com/<username> 프로필의
 | <img src="3.%20레퍼런스/04_browser_portfolio_cv_animated.gif" width="320" alt="Academic Portfolio" /> | **Academic Portfolio** | `04_browser_portfolio_cv_animated.gif` |
 | <img src="3.%20레퍼런스/02_gdgoc_portfolio_4color_animated.gif" width="320" alt="Portfolio Template" /> | **Portfolio Template (GDGoC C&C)** | `02_gdgoc_portfolio_4color_animated.gif` |
 | <img src="3.%20레퍼런스/01_logostudio_arcade_gif_badge_animated.gif" width="320" alt="LogoStudio" /> | **LogoStudio** | `01_logostudio_arcade_gif_badge_animated.gif` |
+| <img src="3.%20레퍼런스/01_edgetrack_21_badge_animated.gif" width="320" alt="EdgeTrack Blackjack" /> | **EdgeTrack Blackjack** | `01_edgetrack_21_badge_animated.gif` |
 
 ### 프로필 헤더 · 푸터 (M2 도쿄나이트 터미널, 2종)
 
