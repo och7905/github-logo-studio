@@ -120,3 +120,10 @@ powershell -ExecutionPolicy Bypass `
   -ExtractDir "1. 작업물\verify" `
   -SampleFrames "0,10,20,30"
 ```
+
+---
+
+## 라이선스
+
+- **코드 · AI 스킬 · 문서 (`Skill/` 및 스크립트)**: [MIT License](LICENSE)를 따릅니다. 자유롭게 클론·수정·사용하여 새 프로젝트 로고 및 배너를 제작할 수 있습니다.
+- **레퍼런스 아카이브 (`3. 레퍼런스/*.gif`)**: 개별 프로젝트 로고 및 개인 프로필 배너의 참고용 아카이브로, 별도 허가 없는 무단 재배포 및 재사용을 금합니다 (All Rights Reserved).
